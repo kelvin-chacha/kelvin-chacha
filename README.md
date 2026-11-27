@@ -1,6 +1,6 @@
 ### Hi, I'm Kelvin Chacha 👋
 
-I am a **Software Developer & Systems Architect** who approaches software creation from the ground up—starting from business requirements all the way to deployment. 
+I am a **Software Developer & Systems Architect** who approaches software creation from the ground up-starting from business requirements all the way to deployment. 
 
 Rather than limiting myself to a single tech stack, I focus on understanding the core problem, designing a scalable blueprint, and leveraging **AI-assisted workflows** to build and ship complete solutions across both the backend and frontend.
 
